@@ -1,0 +1,16 @@
+[project]
+name = "gvis"
+version = "0.1.0"
+description = "Live horizontal-bar view of GPU utilization, VRAM and GPU processes (NVML based)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "nvidia-ml-py>=13.615.71",
+]
+
+[project.scripts]
+gvis = "gvis:main"
+
+[build-system]
+requires = ["uv_build>=0.8,<0.12"]
+build-backend = "uv_build"
